@@ -13,7 +13,7 @@
   "author": "wolfinj",
   "license": "ISC",
   "devDependencies": {
-    "parcel": "^2.6.0",
+    "parcel": "^2.16.4",
     "parcel-reporter-static-files-copy": "^1.3.4"
   }
 }
